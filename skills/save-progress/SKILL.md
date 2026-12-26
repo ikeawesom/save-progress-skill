@@ -1,11 +1,13 @@
 ---
 name: save-progress
-description: Writes short notes about this project to AI-NOTES.md, so a new session can carry on where this one stopped. Use when the user types /save-progress, or says "save my progress" or "write notes for next time".
+description: Writes short notes about this project to AI-NOTES.md, so a new session can carry on where this one stopped. Use when the user runs save-progress by name (such as /save-progress or $save-progress), or says "save my progress" or "write notes for next time".
 ---
 
 # save-progress
 
 Write down what the next session needs to know, in one file: `AI-NOTES.md` in the project folder.
+
+If you can't read or write files, as in a chat window, say so. Ask the user to paste their old notes if they have any, then show the new notes for them to copy and keep.
 
 ## 1. Read what's there
 
@@ -51,4 +53,4 @@ Never write passwords, keys, tokens, ID numbers or other people's private detail
 
 Change no other file. Don't commit, push or send anything.
 
-Tell the user what you saved in two or three lines. Then say: "Next time, open a new session in this folder and type /next." The user types `/next` themselves, so it may not show in your own list of skills. Don't mention that.
+Tell the user what you saved in two or three lines. Then say: "Next time, open a new session in this folder and run the next skill, for example /next, or $next in Codex."
